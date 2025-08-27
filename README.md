@@ -34,6 +34,12 @@ curl -s -X POST http://localhost:8000/api/process \
   -d '{"sample_id": 1, "value": 2.0}'
 ```
 
+## API Quick Reference
+
+- GET `/api/health`: Service health.
+- POST `/api/process`: Log/export BIDS events (stub).
+- GET `/`: Basic project info.
+
 ## Contributor Quickstart
 
 ```bash
